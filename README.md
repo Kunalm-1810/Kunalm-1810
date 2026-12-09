@@ -14,8 +14,8 @@
 
 ## 👨‍💻 About Me
 
-* 🌱 Currently learning **DevOps, Cloud Computing, and Infrastructure Automation**
-* 🐧 Strengthening my Linux, networking, and scripting fundamentals
+* 🌱 Currently learning & working **DevOps, Cloud Computing, and Infrastructure Automation**
+* 🐧 Strengthening my Linux, networking, and scripting fundamentals on multiple distros
 * ☁️ Exploring AWS and cloud-native technologies
 * 🐳 Building containerized applications with Docker
 * ☸️ Learning Kubernetes orchestration
